@@ -1,0 +1,11 @@
+#include "posts.h"
+#ifndef FEED_H
+#define FEED_H
+
+/**
+ * Function that handles the calling of every command from task 3
+*
+*/
+void handle_input_feed(char *input, int **adj_mat, post_array_t *posts);
+
+#endif // FEED_H
